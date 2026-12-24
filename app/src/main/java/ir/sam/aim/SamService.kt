@@ -384,3 +384,4 @@ class SamVpn : VpnService() {
         private const val CHV = "sam_vpn"
         private const val NIDV = 2202
     }
+}
